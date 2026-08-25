@@ -3,7 +3,7 @@ var document = require('../lib/document')
   , assert = require('chai').assert
   , _ = require('underscore')
   , async = require('async')
-  , util = require('util')
+  , util = require('../lib/util')
   , fs = require('fs')
   ;
 

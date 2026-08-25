@@ -184,7 +184,6 @@ describe('Cursor', function () {
     });
   });   // ===== End of 'Without sorting' =====
 
-
   describe('Sorting of the results', function () {
 
     beforeEach(function (done) {
@@ -1158,5 +1157,3 @@ describe('Cursor', function () {
   }); // End of 'Live Query'
 
 });
-
-

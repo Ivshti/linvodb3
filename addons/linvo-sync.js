@@ -1,6 +1,6 @@
 var async = require("async"),
     fs = require("fs"),
-    _ = require("underscore");
+    _ = require("es-toolkit/compat");
 
 module.exports = function setupSync(model, api, options)
 {

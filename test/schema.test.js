@@ -1,7 +1,7 @@
 var should = require('chai').should()
   , assert = require('chai').assert
   , testDb = 'workspace/test3.db'
-  , util = require('util')
+  , util = require('../lib/util')
   , fs = require('fs')
   , path = require('path')
   , _ = require('underscore')

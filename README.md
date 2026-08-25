@@ -1,6 +1,8 @@
 LinvoDB
 =========
 
+> This repository is forked from [Ivshti/linvodb3](https://github.com/Ivshti/linvodb3) and contains modifications maintained by BanbanAI.
+
 LinvoDB is a Node.js/NW.js/Electron persistent DB with MongoDB / Mongoose-like features and interface.
 
 ### Features:
